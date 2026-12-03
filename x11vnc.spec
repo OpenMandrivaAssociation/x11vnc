@@ -4,7 +4,7 @@ Release:        2
 Summary:        VNC server for the current X11 session
 License:        GPLv2+
 Group:          System/X11
-URL:            https://www.karlrunge.com/x11vnc/
+URL:            https://github.com/LibVNC/x11vnc
 Source0:        https://github.com/LibVNC/%{name}/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:	autoconf
